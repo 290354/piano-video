@@ -1,0 +1,69 @@
+{
+  "title": "拱 桥",
+  "titleEn": "The Arch",
+  "key": "A",
+  "mode": "dorian",
+  "bpm": 108,
+  "meter": [3, 4],
+  "bars": 32,
+  "duration": 55.8,
+  "sizeMB": 18.55,
+  "date": "20261129",
+  "ending": "ring",
+  "critic": {
+    "动机辨识": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "动机变形": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "音程多样": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "音域": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "力度层次": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "织体变化": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "低音独立": {"cand1": 0.5, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "和声色彩": {"cand1": 0.9, "cand2": 0.9, "cand3": 0.9, "cand4": 0.9},
+    "离调密度": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "密度对比": {"cand1": 1.0, "cand2": 0.4, "cand3": 0.18, "cand4": 0.18},
+    "终止式": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "新颖度": {"cand1": 1.0, "cand2": 1.0, "cand3": 1.0, "cand4": 1.0},
+    "score": {"cand1": 94.4, "cand2": 94.7, "cand3": 93.2, "cand4": 93.2}
+  },
+  "critic3": {
+    "cand1": {"bridge": 77, "develop": 100, "tension": 80, "expression": 89, "total": 86.6},
+    "cand2": {"bridge": 79, "develop": 100, "tension": 92, "expression": 90, "total": 90.0},
+    "cand3": {"bridge": 81, "develop": 100, "tension": 84, "expression": 90, "total": 88.9},
+    "cand4": {"bridge": 81, "develop": 100, "tension": 96, "expression": 91, "total": 91.7}
+  },
+  "critic4": {
+    "cand1": {"form": 83, "counter": 83, "distance": 85, "total": 83.6},
+    "cand2": {"form": 92, "counter": 91, "distance": 98, "total": 93.7},
+    "cand3": {"form": 74, "counter": 92, "distance": 85, "total": 83.5},
+    "cand4": {"form": 87, "counter": 92, "distance": 68, "total": 82.3}
+  },
+  "expression": {
+    "marks_per_bar": 0.59,
+    "pedal_per_bar": 1.0,
+    "articulated_ratio": 0.75,
+    "dyn_points": 12
+  },
+  "sections": [
+    {"name": "A", "start": 0, "end": 7},
+    {"name": "L1", "start": 7, "end": 9},
+    {"name": "B", "start": 9, "end": 15},
+    {"name": "L2", "start": 15, "end": 17},
+    {"name": "A'", "start": 17, "end": 23},
+    {"name": "L3", "start": 23, "end": 25},
+    {"name": "C", "start": 25, "end": 29},
+    {"name": "Coda", "start": 29, "end": 32}
+  ],
+  "patterns": [
+    "arch-top",
+    "dim-link",
+    "eb-close",
+    "echo-link",
+    "inverted-waltz",
+    "pedal-link",
+    "quiet-canon",
+    "waltz-seed"
+  ],
+  "sheet": ["daily.musicxml", "daily.pdf", "daily.mscz"],
+  "winner": "cand2",
+  "critic2_best": 94.7
+}

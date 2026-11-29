@@ -434,11 +434,11 @@ def build_xml(score_path):
         for v, notes in vd.items():
             for n in notes:
                 if n["tout"]:
-                    nxt = sorted(vd.get(bar + 1, {}).get(v, []), key=lambda x: x["u"])
+                    nxt = sorted(per_bar.get(bar + 1, {}).get(v, []), key=lambda x: x["u"])
                     if not (nxt and nxt[0]["u"] == 0 and nxt[0]["p"] == n["p"]):
                         n["tout"] = False
                 if n["tin"]:
-                    prv = sorted(vd.get(bar - 1, {}).get(v, []), key=lambda x: x["u"])
+                    prv = sorted(per_bar.get(bar - 1, {}).get(v, []), key=lambda x: x["u"])
                     if not (prv and prv[-1]["u"] + prv[-1]["dur"] == bar_u
                             and prv[-1]["p"] == n["p"]):
                         n["tin"] = False
