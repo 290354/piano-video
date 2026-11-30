@@ -1,0 +1,202 @@
+{
+ "title": "余 烬",
+ "titleEn": "Embers",
+ "key": "C#",
+ "mode": "minor",
+ "bpm": 84,
+ "meter": [
+  3,
+  4
+ ],
+ "bars": 31,
+ "duration": 72.768,
+ "sizeMB": 20.4,
+ "date": "20261130",
+ "critic": {
+  "critic2": {
+   "动机辨识": 1.0,
+   "动机变形": 1.0,
+   "音程多样": 1.0,
+   "音域": 1.0,
+   "力度层次": 1.0,
+   "织体变化": 1.0,
+   "低音独立": 1.0,
+   "和声色彩": 0.9,
+   "离调密度": 1.0,
+   "密度对比": 1.0,
+   "终止式": 1.0,
+   "新颖度": 1.0,
+   "总分": 98.9
+  },
+  "critic3": {
+   "bridge": 79,
+   "develop": 100,
+   "tension": 100,
+   "expression": 100,
+   "总分": 93.8
+  },
+  "critic4": {
+   "form": 87,
+   "counter": 93,
+   "distance": 99,
+   "总分": 92.8
+  }
+ },
+ "criticRanking": {
+  "cand1": 92.60000000000001,
+  "cand2": 95.16666666666667,
+  "cand3": 90.0,
+  "cand4": 84.96666666666667
+ },
+ "winner": "cand2",
+ "expression": {
+  "marksPerBar": 0.9,
+  "pedalPerBar": 1.0,
+  "articulatedNoteRatio": 1.0,
+  "dynPoints": 13,
+  "dynRange": 0.7
+ },
+ "sections": [
+  {
+   "name": "A",
+   "startBar": 0,
+   "endBar": 5,
+   "texture": "waltz2",
+   "kind": "theme",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "L1",
+   "startBar": 6,
+   "endBar": 7,
+   "texture": "dissolve",
+   "kind": "invert",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "B",
+   "startBar": 8,
+   "endBar": 11,
+   "texture": "canon",
+   "kind": "canon",
+   "key": "G",
+   "mode": "major"
+  },
+  {
+   "name": "L2",
+   "startBar": 12,
+   "endBar": 13,
+   "texture": "echo",
+   "kind": "sparse",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "C",
+   "startBar": 14,
+   "endBar": 19,
+   "texture": "drone",
+   "kind": "compress",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "L3",
+   "startBar": 20,
+   "endBar": 21,
+   "texture": "broken",
+   "kind": "augment",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "A'",
+   "startBar": 22,
+   "endBar": 25,
+   "texture": "inverted-hands",
+   "kind": "invert",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "Coda",
+   "startBar": 26,
+   "endBar": 30,
+   "texture": "single-note",
+   "kind": "sparse",
+   "key": "G",
+   "mode": "major"
+  }
+ ],
+ "patterns": [
+  "broken",
+  "canon",
+  "dissolve",
+  "drone",
+  "echo",
+  "inverted-hands",
+  "single-note",
+  "waltz2"
+ ],
+ "motifForms": {
+  "P": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   16,
+   18
+  ],
+  "I": [
+   3,
+   6,
+   7,
+   22,
+   23,
+   24
+  ],
+  "R": [
+   2,
+   16,
+   19
+  ],
+  "RI": [
+   4,
+   23
+  ],
+  "aug": [
+   20,
+   21
+  ],
+  "dimin": [
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ "ending": "ring",
+ "sheet": {
+  "files": [
+   "daily.musicxml",
+   "daily.pdf",
+   "daily.mscz"
+  ],
+  "pages": 2,
+  "scale": 4.6
+ },
+ "loudness": {
+  "integratedLUFS": -14.7,
+  "LRA": 18.6,
+  "truePeakdBFS": -1.6
+ },
+ "rmsContrast": {
+  "rangeDb": 15.9,
+  "loudest": "B (bar8-11)",
+  "quietest": "Coda (bar26-30)"
+ }
+}
