@@ -1,0 +1,14 @@
+
+candidate                   score   动机辨识  动机变形  音程多样    音域  力度层次  织体变化  低音独立  和声色彩  离调密度  密度对比   终止式   新颖度
+cand1.json                   98.9   1.00  1.00  1.00  1.00  1.00  1.00  1.00  0.90  1.00  1.00  1.00  1.00
+cand2.json                   98.9   1.00  1.00  1.00  1.00  1.00  1.00  1.00  0.90  1.00  1.00  1.00  1.00
+cand4.json                   98.6   1.00  1.00  0.97  1.00  1.00  1.00  1.00  0.90  1.00  1.00  1.00  1.00
+cand3.json                   98.5   1.00  1.00  1.00  1.00  1.00  1.00  1.00  0.90  1.00  1.00  1.00  0.91
+
+cand1.json                 动机 10次/4形  大跳 13% 织体 8种(canon-stretto,chromatic-walk,double-line,fifths,germ,hammer,remote-field,statement)  色彩 5种/100% 离调 33%  低音 4位/0.45  力度差 0.85  距离 0.42
+cand2.json                 动机 10次/4形  大跳 23% 织体 8种(dissolve,echo,fifth-canon,inverted-hands,letter-waltz,pedal,remote-field,single-note)  色彩 5种/100% 离调 51%  低音 4位/0.65  力度差 0.71  距离 0.34
+cand4.json                 动机 7次/4形  大跳 9% 织体 7种(chromatic-link,reprise-cut,rondo-theme,step-link,third-field,tritone-canon,variation)  色彩 8种/100% 离调 59%  低音 4位/0.34  力度差 0.73  距离 0.52
+cand3.json                 动机 9次/3形  大跳 17% 织体 8种(bare,fifths,fugato,inversion,second-subject,tenths,third-sequence,tritone-land)  色彩 7种/100% 离调 54%  低音 5位/0.44  力度差 0.71  距离 0.23
+
+WINNER: /tmp/cand_20261201/cand1.json  (98.9)
+copied -> /tmp/cand_20261201/c2_winner.json

@@ -1,0 +1,18 @@
+
+file                          total   form  counter  distance
+cand1.json                     82.3     84       84        79
+    form: ending cut; peak bar 32 (94% through); no literal return; 1 hard drops
+    counter: mel/cnt 126/92 notes, second over 61% of bars; 13 imitations; contrary 12/18; independent onsets 19%; peak solo-chords 0%
+    distance: sections B:C#(6); 10 distant roots; 5 out-of-scale roots; ends on Gmaj7 (fifths 0)
+cand2.json                     88.8     87       85        95
+    form: ending ring; peak bar 12 (32% through); return texture=inverted-hands key=F slow=False; 0 hard drops
+    counter: mel/cnt 125/51 notes, second over 59% of bars; 10 imitations; contrary 7/15; independent onsets 53%; peak solo-chords 0%
+    distance: sections B:B(6), C:Db(4), Coda:A(4); 21 distant roots; 13 out-of-scale roots; ends on Am9 (fifths 4)
+cand3.json                     91.6     97       78       100
+    form: ending ring; peak bar 16 (42% through); return texture=inversion key=E slow=False; 2 hard drops
+    counter: mel/cnt 116/72 notes, second over 56% of bars; 7 imitations; contrary 15/17; independent onsets 9%; peak solo-chords 0%
+    distance: sections T:Bb(6), B:Bb(6), Dev:Db(3), Coda:Bb(6); 17 distant roots; 14 out-of-scale roots; ends on Bbmaj7 (fifths 6)
+cand4.json                     85.6     88       84        85
+    form: ending cut; peak bar 32 (97% through); return texture=variation key=A slow=False; 1 hard drops
+    counter: mel/cnt 132/88 notes, second over 66% of bars; 11 imitations; contrary 13/19; independent onsets 16%; peak solo-chords 0%
+    distance: sections B:F(4), C:Eb(6); 13 distant roots; 11 out-of-scale roots; ends on Amaj7 (fifths 0)

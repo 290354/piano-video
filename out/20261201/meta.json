@@ -1,0 +1,309 @@
+{
+ "title": "象 牙 与 霜",
+ "titleEn": "Ivory and Frost",
+ "key": "E",
+ "mode": "minor",
+ "meter": [
+  4,
+  4
+ ],
+ "bpm": 72,
+ "bars": 36,
+ "duration": 126.9,
+ "sizeMB": 32.4,
+ "date": "20261201",
+ "critic": {
+  "critic2": {
+   "动机辨识": 1.0,
+   "动机变形": 1.0,
+   "音程多样": 1.0,
+   "音域": 1.0,
+   "力度层次": 1.0,
+   "织体变化": 1.0,
+   "低音独立": 1.0,
+   "和声色彩": 0.9,
+   "离调密度": 1.0,
+   "密度对比": 1.0,
+   "终止式": 1.0,
+   "新颖度": 0.91,
+   "总分": 98.5
+  },
+  "critic3": {
+   "bridge": 71,
+   "develop": 100,
+   "tension": 100,
+   "expression": 100,
+   "总分": 91.4
+  },
+  "critic4": {
+   "form": 97,
+   "counter": 78,
+   "distance": 100,
+   "总分": 91.6
+  }
+ },
+ "criticRanking": {
+  "cand1": 87.9,
+  "cand2": 91.2,
+  "cand3": 93.83,
+  "cand4": 89.3
+ },
+ "winner": "cand3",
+ "expression": {
+  "marksPerBar": 0.97,
+  "pedalPerBar": 1.0,
+  "articulatedNoteRatio": 0.29,
+  "dynPoints": 17,
+  "dynRange": 0.66
+ },
+ "sections": [
+  {
+   "name": "Intro",
+   "startBar": 0,
+   "endBar": 3,
+   "texture": "fifths",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "A",
+   "startBar": 3,
+   "endBar": 11,
+   "texture": "tenths",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "T",
+   "startBar": 11,
+   "endBar": 13,
+   "texture": "third-sequence",
+   "key": "Bb",
+   "mode": "major"
+  },
+  {
+   "name": "B",
+   "startBar": 13,
+   "endBar": 19,
+   "texture": "second-subject",
+   "key": "Bb",
+   "mode": "major"
+  },
+  {
+   "name": "L1",
+   "startBar": 19,
+   "endBar": 21,
+   "texture": "fifths",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "Dev",
+   "startBar": 21,
+   "endBar": 28,
+   "texture": "fugato",
+   "key": "Db",
+   "mode": "major"
+  },
+  {
+   "name": "L2",
+   "startBar": 28,
+   "endBar": 30,
+   "texture": "bare",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "A'",
+   "startBar": 30,
+   "endBar": 34,
+   "texture": "inversion",
+   "key": null,
+   "mode": null
+  },
+  {
+   "name": "Coda",
+   "startBar": 34,
+   "endBar": 36,
+   "texture": "tritone-land",
+   "key": "Bb",
+   "mode": "major"
+  }
+ ],
+ "patterns": [
+  "bare",
+  "fifths",
+  "fugato",
+  "inversion",
+  "second-subject",
+  "tenths",
+  "third-sequence",
+  "tritone-land"
+ ],
+ "motifForms": {
+  "P": [
+   0,
+   2,
+   3,
+   11,
+   21,
+   30
+  ],
+  "I": [
+   7,
+   9,
+   22,
+   26
+  ],
+  "R": [
+   24
+  ],
+  "RI": [
+   23
+  ],
+  "aug": [
+   20,
+   28
+  ]
+ },
+ "ending": "ring",
+ "sheet": {
+  "files": [
+   "daily.musicxml",
+   "daily.pdf",
+   "daily.mscz"
+  ],
+  "pages": 2,
+  "scale": 5.5
+ },
+ "loudness": {
+  "integratedLUFS": -14.0,
+  "LRA": 13.7,
+  "truePeakdBFS": -2.1
+ },
+ "rmsContrast": {
+  "rangeDb": 12.5,
+  "loudest": "B (bar13-19)",
+  "quietest": "Intro (bar0-3)"
+ },
+ "criticsRaw": {
+  "critic2": {
+   "cand1": {
+    "动机辨识": 1.0,
+    "动机变形": 1.0,
+    "音程多样": 1.0,
+    "音域": 1.0,
+    "力度层次": 1.0,
+    "织体变化": 1.0,
+    "低音独立": 1.0,
+    "和声色彩": 0.9,
+    "离调密度": 1.0,
+    "密度对比": 1.0,
+    "终止式": 1.0,
+    "新颖度": 1.0,
+    "总分": 98.9
+   },
+   "cand2": {
+    "动机辨识": 1.0,
+    "动机变形": 1.0,
+    "音程多样": 1.0,
+    "音域": 1.0,
+    "力度层次": 1.0,
+    "织体变化": 1.0,
+    "低音独立": 1.0,
+    "和声色彩": 0.9,
+    "离调密度": 1.0,
+    "密度对比": 1.0,
+    "终止式": 1.0,
+    "新颖度": 1.0,
+    "总分": 98.9
+   },
+   "cand4": {
+    "动机辨识": 1.0,
+    "动机变形": 1.0,
+    "音程多样": 0.97,
+    "音域": 1.0,
+    "力度层次": 1.0,
+    "织体变化": 1.0,
+    "低音独立": 1.0,
+    "和声色彩": 0.9,
+    "离调密度": 1.0,
+    "密度对比": 1.0,
+    "终止式": 1.0,
+    "新颖度": 1.0,
+    "总分": 98.6
+   },
+   "cand3": {
+    "动机辨识": 1.0,
+    "动机变形": 1.0,
+    "音程多样": 1.0,
+    "音域": 1.0,
+    "力度层次": 1.0,
+    "织体变化": 1.0,
+    "低音独立": 1.0,
+    "和声色彩": 0.9,
+    "离调密度": 1.0,
+    "密度对比": 1.0,
+    "终止式": 1.0,
+    "新颖度": 0.91,
+    "总分": 98.5
+   }
+  },
+  "critic3": {
+   "cand1": {
+    "bridge": 64,
+    "develop": 100,
+    "tension": 80,
+    "expression": 88,
+    "总分": 82.5
+   },
+   "cand2": {
+    "bridge": 66,
+    "develop": 100,
+    "tension": 96,
+    "expression": 85,
+    "总分": 85.9
+   },
+   "cand3": {
+    "bridge": 71,
+    "develop": 100,
+    "tension": 100,
+    "expression": 100,
+    "总分": 91.4
+   },
+   "cand4": {
+    "bridge": 69,
+    "develop": 100,
+    "tension": 80,
+    "expression": 87,
+    "总分": 83.7
+   }
+  },
+  "critic4": {
+   "cand1": {
+    "form": 84,
+    "counter": 84,
+    "distance": 79,
+    "总分": 82.3
+   },
+   "cand2": {
+    "form": 87,
+    "counter": 85,
+    "distance": 95,
+    "总分": 88.8
+   },
+   "cand3": {
+    "form": 97,
+    "counter": 78,
+    "distance": 100,
+    "总分": 91.6
+   },
+   "cand4": {
+    "form": 88,
+    "counter": 84,
+    "distance": 85,
+    "总分": 85.6
+   }
+  }
+ }
+}
