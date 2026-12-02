@@ -1,0 +1,18 @@
+
+file                          total   form  counter  distance
+cand1.json                     82.0     82       79        85
+    form: ending cut; peak bar 32 (97% through); no literal return; 0 hard drops
+    counter: mel/cnt 148/96 notes, second over 59% of bars; 39 imitations; contrary 3/14; independent onsets 40%; peak solo-chords 0%
+    distance: sections Tritone:G(6); 11 distant roots; 9 out-of-scale roots; ends on C#m9 (fifths 0)
+cand2.json                     91.1     92       81       100
+    form: ending cut; peak bar 12 (32% through); no literal return; 1 hard drops
+    counter: mel/cnt 131/64 notes, second over 62% of bars; 17 imitations; contrary 6/13; independent onsets 26%; peak solo-chords 0%
+    distance: sections Crest:C(6), Canon:Db(1), Coda:C(6); 18 distant roots; 14 out-of-scale roots; ends on Cmaj9 (fifths 6)
+cand3.json                     89.8     93       81        95
+    form: ending ring; peak bar 36 (97% through); no literal return; 2 hard drops
+    counter: mel/cnt 122/80 notes, second over 58% of bars; 8 imitations; contrary 16/18; independent onsets 11%; peak solo-chords 0%
+    distance: sections Transition:Eb(3), Subtheme:F#(6), Development:Ab(4), Coda:E(4); 16 distant roots; 9 out-of-scale roots; ends on E (fifths 4)
+cand4.json                     80.9     71       87        85
+    form: ending ring; peak bar 28 (84% through); no literal return; 1 hard drops
+    counter: mel/cnt 145/116 notes, second over 69% of bars; 23 imitations; contrary 13/16; independent onsets 20%; peak solo-chords 0%
+    distance: sections Episode-B:E(6), Episode-C:Db(3); 15 distant roots; 10 out-of-scale roots; ends on Bbm9 (fifths 0)

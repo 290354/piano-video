@@ -1,0 +1,168 @@
+{
+ "title": "折 光",
+ "titleEn": "REFRACTION",
+ "key": "F#",
+ "mode": "minor",
+ "meter": [
+  3,
+  4
+ ],
+ "bpm": 88,
+ "bars": 34,
+ "duration": 72.72,
+ "sizeMB": 22.2,
+ "date": "20261202",
+ "ending": "cut",
+ "skeleton": "拱形（Opening-L1-Crest-L2-Canon-A'-L3-Coda，高潮在前1/3）",
+ "critic": {
+  "critic2": {
+   "动机辨识": 1.0,
+   "动机变形": 1.0,
+   "音程多样": 1.0,
+   "音域": 1.0,
+   "力度层次": 1.0,
+   "织体变化": 1.0,
+   "低音独立": 1.0,
+   "和声色彩": 0.9,
+   "离调密度": 1.0,
+   "密度对比": 1.0,
+   "终止式": 1.0,
+   "新颖度": 0.92,
+   "总分": 98.6
+  },
+  "critic3": {
+   "bridge": 89,
+   "develop": 100,
+   "tension": 89,
+   "expression": 92,
+   "总分": 92.5
+  },
+  "critic4": {
+   "form": 92,
+   "counter": 81,
+   "distance": 100,
+   "总分": 91.1
+  }
+ },
+ "criticRanking": {
+  "cand1": 87.1,
+  "cand2": 94.07,
+  "cand3": 86.97,
+  "cand4": 83.6
+ },
+ "winner": "cand2",
+ "expression": {
+  "marksPerBar": 0.65,
+  "pedalPerBar": 1.0,
+  "articulatedNoteRatio": 1.0,
+  "dynPoints": 13,
+  "dynRange": 0.76,
+  "tempoNodes": 4,
+  "rit": true
+ },
+ "sections": [
+  {
+   "name": "Opening",
+   "startBar": 0,
+   "endBar": 7,
+   "texture": "waltz",
+   "pattern": "none",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.76
+  },
+  {
+   "name": "L1",
+   "startBar": 7,
+   "endBar": 9,
+   "texture": "echo",
+   "pattern": "none",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.8
+  },
+  {
+   "name": "Crest",
+   "startBar": 9,
+   "endBar": 15,
+   "texture": "crest",
+   "pattern": "none",
+   "key": "C",
+   "mode": "major",
+   "dynamic": 0.94
+  },
+  {
+   "name": "L2",
+   "startBar": 15,
+   "endBar": 17,
+   "texture": "dissolve",
+   "pattern": "none",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.64
+  },
+  {
+   "name": "Canon",
+   "startBar": 17,
+   "endBar": 23,
+   "texture": "canon",
+   "pattern": "none",
+   "key": "Db",
+   "mode": "major",
+   "dynamic": 0.8
+  },
+  {
+   "name": "A'",
+   "startBar": 23,
+   "endBar": 29,
+   "texture": "inverted-hands",
+   "pattern": "none",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.74
+  },
+  {
+   "name": "L3",
+   "startBar": 29,
+   "endBar": 31,
+   "texture": "pedal",
+   "pattern": "none",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.58
+  },
+  {
+   "name": "Coda",
+   "startBar": 31,
+   "endBar": 34,
+   "texture": "single-note",
+   "pattern": "none",
+   "key": "C",
+   "mode": "major",
+   "dynamic": 0.52
+  }
+ ],
+ "patterns": [
+  "canon",
+  "crest",
+  "dissolve",
+  "echo",
+  "inverted-hands",
+  "pedal",
+  "single-note",
+  "waltz"
+ ],
+ "sheet": [
+  "daily.musicxml",
+  "daily.pdf",
+  "daily.mscz"
+ ],
+ "motifForms": [
+  "P",
+  "I",
+  "R",
+  "RI"
+ ],
+ "remoteModulation": "F#小调 → C大调（三全音）/ Db大调",
+ "functionalColorEvents": 6
+}

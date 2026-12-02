@@ -1,0 +1,14 @@
+
+file                          total  bridge  develop  tension   expr
+cand1.json                     90.4      72      100      100     94
+    bridge: bar4:link; bar4:wedge; bar4:bass-step; bar6:link-out; bar6:wedge; bar6:dyn-slope; bar6:bass-step; bar12:link; bar12:wedge; bar12:dyn-slope; bar12:bass-step; bar14:link-out; bar14:wedge; bar14:dyn-slope; bar18:link; bar18:wedge; bar18:dyn-slope; bar18:bass-step; bar20:link-out; bar20:wedge; bar20:dyn-slope; bar26:link; bar26:wedge; bar26:dyn-slope; bar28:wedge; bar28:dyn-slope; bar28:bass-step
+    develop: return similarity 0.62 | tension events 17 | marks 23/32bar, pedal 32, arts 100%
+cand2.json                     92.5      89      100       89     92
+    bridge: bar7:link; bar7:wedge; bar7:dyn-slope; bar7:bass-step; bar7:density-ok; bar9:link-out; bar9:wedge; bar9:dyn-slope; bar9:bass-step; bar9:density-ok; bar15:link; bar15:wedge; bar15:dyn-slope; bar15:bass-step; bar15:density-ok; bar17:link-out; bar17:wedge; bar17:dyn-slope; bar17:bass-step; bar17:density-ok; bar23:wedge; bar23:dyn-slope; bar23:bass-step; bar23:density-ok; bar29:link; bar29:wedge; bar29:dyn-slope; bar29:density-ok; bar31:wedge; bar31:dyn-slope; bar31:bass-step; bar31:density-ok
+    develop: return similarity 0.50 | tension events 12 | marks 22/34bar, pedal 34, arts 100%
+cand3.json                     85.1      74      100       74     94
+    bridge: bar3:wedge; bar3:dyn-slope; bar3:bass-step; bar3:density-ok; bar11:link; bar11:wedge; bar11:dyn-slope; bar11:density-ok; bar13:link-out; bar13:wedge; bar13:dyn-slope; bar13:density-ok; bar19:link; bar19:wedge; bar19:dyn-slope; bar19:density-ok; bar21:link-out; bar21:wedge; bar21:dyn-slope; bar21:density-ok; bar28:link; bar28:wedge; bar28:dyn-slope; bar30:link-out; bar30:wedge; bar30:dyn-slope; bar30:bass-step; bar34:wedge; bar34:dyn-slope; bar34:density-ok
+    develop: return similarity 0.40 | tension events 17 | marks 26/36bar, pedal 36, arts 46%
+cand4.json                     81.0      64      100       68     94
+    bridge: bar6:link; bar6:wedge; bar6:dyn-slope; bar8:link-out; bar8:wedge; bar8:dyn-slope; bar8:bass-step; bar14:link; bar14:wedge; bar14:dyn-slope; bar16:link-out; bar16:wedge; bar16:dyn-slope; bar22:link; bar22:wedge; bar22:dyn-slope; bar24:link-out; bar24:wedge; bar24:dyn-slope; bar28:link; bar28:wedge; bar28:dyn-slope; bar30:wedge; bar30:dyn-slope
+    develop: return similarity 0.46 | tension events 10 | marks 23/32bar, pedal 32, arts 100%
