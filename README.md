@@ -141,6 +141,7 @@ GitHub 拉整仓很慢，实际是读了两个仓库的 `SKILL.md`，按其方�
 | 2026-11-30 | 余 烬 | 升C 小调 · 84 BPM · 31 小节 | 72.8 s | [daily-20261130](https://github.com/290354/piano-video/releases/tag/daily-20261130) |
 | 2026-12-01 | 象 牙 与 霜 | E 小调 · 72 BPM · 36 小节 | 126.9 s | [daily-20261201](https://github.com/290354/piano-video/releases/tag/daily-20261201) |
 | 2026-12-02 | 折 光 | 升F 小调 · 88 BPM · 34 小节 | 72.7 s | [daily-20261202](https://github.com/290354/piano-video/releases/tag/daily-20261202) |
+| 2026-12-03 | 弧 光 | 降B 小调 · 92 BPM · 34 小节 | 75.4 s | [daily-20261203](https://github.com/290354/piano-video/releases/tag/daily-20261203) |
 | 2026-11-21 | 铁轨 ↻ | D 多利亚 · 112 BPM · 24 小节 | 57.1 s | [rework-tracks](https://github.com/290354/piano-video/releases/tag/rework-tracks) |
 | 2026-11-21 | 三月的信 ↻ | F 小调 · 76 BPM · 26 小节 | 66.3 s | [rework-letter](https://github.com/290354/piano-video/releases/tag/rework-letter) |
 | 2026-11-21 | 铜与霜 ↻ | C 小调 · 63 BPM · 28 小节 | 113.7 s | [rework-brass](https://github.com/290354/piano-video/releases/tag/rework-brass) |

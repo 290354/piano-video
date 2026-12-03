@@ -1,0 +1,131 @@
+{
+ "title": "弧 光",
+ "titleEn": "Arc of Light",
+ "key": "Bb",
+ "mode": "minor",
+ "bpm": 92,
+ "bars": 34,
+ "duration": 75.37,
+ "sizeMB": 21.9,
+ "date": "20261203",
+ "critic": {
+  "动机辨识": 100.0,
+  "动机变形": 100.0,
+  "音程多样": 100.0,
+  "音域": 100.0,
+  "力度层次": 100.0,
+  "织体变化": 100.0,
+  "低音独立": 100.0,
+  "和声色彩": 90.0,
+  "离调密度": 100.0,
+  "密度对比": 100.0,
+  "终止式": 100.0,
+  "新颖度": 100.0
+ },
+ "critic3": {
+  "bridge": 83.7,
+  "develop": 100.0,
+  "tension": 100.0,
+  "expression": 100.0,
+  "total": 95.1
+ },
+ "critic4": {
+  "form": 91.7,
+  "counter": 83.7,
+  "distance": 95.0,
+  "total": 90.1
+ },
+ "critic2_total": 98.9,
+ "expression": {
+  "marks_per_bar": 1.82,
+  "pedal_per_bar": 1.0,
+  "articulated_ratio": 1.0
+ },
+ "sections": [
+  {
+   "name": "A",
+   "start": 0,
+   "end": 5,
+   "texture": "opening",
+   "key": null
+  },
+  {
+   "name": "L1",
+   "start": 5,
+   "end": 7,
+   "texture": "echo",
+   "key": null
+  },
+  {
+   "name": "Crest",
+   "start": 7,
+   "end": 12,
+   "texture": "crest",
+   "key": "Bb"
+  },
+  {
+   "name": "L2",
+   "start": 12,
+   "end": 14,
+   "texture": "dissolve",
+   "key": null
+  },
+  {
+   "name": "Unwind",
+   "start": 14,
+   "end": 22,
+   "texture": "unwind",
+   "key": "E"
+  },
+  {
+   "name": "L3",
+   "start": 22,
+   "end": 24,
+   "texture": "echo",
+   "key": null
+  },
+  {
+   "name": "A'",
+   "start": 24,
+   "end": 30,
+   "texture": "inverted-hands",
+   "key": null
+  },
+  {
+   "name": "L4",
+   "start": 30,
+   "end": 32,
+   "texture": "fifths",
+   "key": null
+  },
+  {
+   "name": "Coda",
+   "start": 32,
+   "end": 34,
+   "texture": "single-note",
+   "key": "D"
+  }
+ ],
+ "patterns": [
+  "crest",
+  "dissolve",
+  "echo",
+  "fifths",
+  "inverted-hands",
+  "opening",
+  "single-note",
+  "unwind"
+ ],
+ "ending": "ring",
+ "meter": [
+  3,
+  4
+ ],
+ "sheet": [
+  "daily.musicxml",
+  "daily.pdf",
+  "daily.mscz"
+ ],
+ "peak_structure": "arch (climax at bar 11, first third)",
+ "ending_key": "D major (non-tonic)"
+}
