@@ -146,8 +146,23 @@ GitHub 拉整仓很慢，实际是读了两个仓库的 `SKILL.md`，按其方�
 | 2026-11-21 | 铁轨 ↻ | D 多利亚 · 112 BPM · 24 小节 | 57.1 s | [rework-tracks](https://github.com/290354/piano-video/releases/tag/rework-tracks) |
 | 2026-11-21 | 三月的信 ↻ | F 小调 · 76 BPM · 26 小节 | 66.3 s | [rework-letter](https://github.com/290354/piano-video/releases/tag/rework-letter) |
 | 2026-11-21 | 铜与霜 ↻ | C 小调 · 63 BPM · 28 小节 | 113.7 s | [rework-brass](https://github.com/290354/piano-video/releases/tag/rework-brass) |
+| 2026-12-05 | 二 十 一 夜 ★ | E 小调 · 78 BPM · 176 小节 · 11 夜组曲 | 537 s | [suite-20261205](https://github.com/290354/piano-video/releases/tag/suite-20261205) |
 
 每首曲子的**双谱表乐谱**见 [`sheet/`](sheet/)：`.pdf` 直接看或打印，`.mscz` 用 MuseScore Studio 打开可编辑，`.musicxml` 可导入 Sibelius / Dorico / Logic。记谱与音轨同源，每个音都来自同一份 `score.json`。
+
+### 2026-12-05 长篇组曲《二十一夜》★
+
+把上面 21 首每日曲用同一个主导动机与统一的调性骨架编织成一部 11 乐章的长篇组曲，详见 [`out/suite-20261205/README.html`](out/suite-20261205/README.html)。
+
+| 项 | 值 |
+| --- | --- |
+| 素材 | 21 首（2026-11-14 ~ 12-04）的动机、调性、织体真实引用 |
+| 主导动机 | `[0,4,2,1]`（仓库最高频动机家族）—— P / I / R / RI 四形贯穿 |
+| 结构 | 11 夜 + 11 个过渡段；三全音远关系转调（第 7 夜 E→B♭），尾声 C 大调渐进收束 |
+| 对位 | 第 Ⅲ/Ⅵ/Ⅶ/Ⅸ 夜有独立第二声部（卡农、倒影、紧接） |
+| 评审 | critic2 **92.7** · critic3 **90.9** · critic4 **90.3**（三项全过门槛） |
+| 篇幅 | 176 小节 / 2064 音符 / 约 9 分钟 / 18 页谱面 |
+| 结尾 | `ring` |
 
 ### 2026-11-21 重写的三首（↻）
 

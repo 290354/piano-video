@@ -1,0 +1,279 @@
+{
+ "title": "二十一夜",
+ "titleEn": "TWENTY-ONE NIGHTS",
+ "key": "E",
+ "mode": "minor",
+ "bpm": 78,
+ "bars": 176,
+ "duration": 537.4,
+ "sizeMB": 170.81,
+ "date": "2026-12-05",
+ "type": "长篇组曲 · 整合仓库 21 首每日钢琴曲",
+ "sourceTracks": 21,
+ "sourceRange": "2026-11-14 ~ 2026-12-04",
+ "critic": {
+  "suite.json": {
+   "动机辨识": 1.0,
+   "动机变形": 1.0,
+   "音程多样": 0.74,
+   "音域": 1.0,
+   "力度层次": 1.0,
+   "织体变化": 1.0,
+   "低音独立": 0.6,
+   "和声色彩": 0.9,
+   "离调密度": 1.0,
+   "密度对比": 1.0,
+   "终止式": 1.0,
+   "新颖度": 1.0
+  }
+ },
+ "critic3": {
+  "total": 90.9,
+  "bridge": 77,
+  "develop": 100,
+  "tension": 100,
+  "expression": 89
+ },
+ "critic4": {
+  "total": 90.3,
+  "form": 91,
+  "counter": 85,
+  "distance": 95
+ },
+ "expression": {
+  "marks/bar": 0.56,
+  "pedal/bar": 1.0,
+  "dynPoints": 64
+ },
+ "sections": [
+  {
+   "name": "A",
+   "startBar": 0,
+   "endBar": 14,
+   "texture": "drone",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.46
+  },
+  {
+   "name": "L0",
+   "startBar": 14,
+   "endBar": 16,
+   "texture": "arpeggio",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.4
+  },
+  {
+   "name": "N1",
+   "startBar": 16,
+   "endBar": 30,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.58
+  },
+  {
+   "name": "L1",
+   "startBar": 30,
+   "endBar": 32,
+   "texture": "arpeggio",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.42
+  },
+  {
+   "name": "N2",
+   "startBar": 32,
+   "endBar": 46,
+   "texture": "ostinato",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.7
+  },
+  {
+   "name": "L2",
+   "startBar": 46,
+   "endBar": 48,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.5
+  },
+  {
+   "name": "N3",
+   "startBar": 48,
+   "endBar": 62,
+   "texture": "arpeggio",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.74
+  },
+  {
+   "name": "L3",
+   "startBar": 62,
+   "endBar": 64,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.53
+  },
+  {
+   "name": "N4",
+   "startBar": 64,
+   "endBar": 78,
+   "texture": "waltz2",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.68
+  },
+  {
+   "name": "L4",
+   "startBar": 78,
+   "endBar": 80,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.49
+  },
+  {
+   "name": "N5",
+   "startBar": 80,
+   "endBar": 94,
+   "texture": "counter",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.82
+  },
+  {
+   "name": "L5",
+   "startBar": 94,
+   "endBar": 96,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.59
+  },
+  {
+   "name": "N6",
+   "startBar": 96,
+   "endBar": 110,
+   "texture": "pulse",
+   "key": "Bb",
+   "mode": "minor",
+   "dynamic": 1.0
+  },
+  {
+   "name": "L6",
+   "startBar": 110,
+   "endBar": 112,
+   "texture": "arpeggio",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.72
+  },
+  {
+   "name": "N7",
+   "startBar": 112,
+   "endBar": 126,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.72
+  },
+  {
+   "name": "L7",
+   "startBar": 126,
+   "endBar": 128,
+   "texture": "arpeggio",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.52
+  },
+  {
+   "name": "N8",
+   "startBar": 128,
+   "endBar": 142,
+   "texture": "waltz2",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.78
+  },
+  {
+   "name": "L8",
+   "startBar": 142,
+   "endBar": 144,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.56
+  },
+  {
+   "name": "N9",
+   "startBar": 144,
+   "endBar": 158,
+   "texture": "broken",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.74
+  },
+  {
+   "name": "L9",
+   "startBar": 158,
+   "endBar": 160,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.53
+  },
+  {
+   "name": "A'",
+   "startBar": 160,
+   "endBar": 174,
+   "texture": "drone",
+   "key": "C",
+   "mode": "major",
+   "dynamic": 0.5
+  },
+  {
+   "name": "L10",
+   "startBar": 174,
+   "endBar": 176,
+   "texture": "nocturne",
+   "key": null,
+   "mode": null,
+   "dynamic": 0.4
+  }
+ ],
+ "motif": [
+  0,
+  4,
+  2,
+  1
+ ],
+ "motifForms": "P(0,4,8,12,16,20,24,28), I(1,5,9,13,17,21,25,29), R(2,6,10,18,22,26,34,38), RI(3,7,11,19,23,27,35,39)",
+ "patterns": [
+  "arpeggio",
+  "broken",
+  "counter",
+  "drone",
+  "nocturne",
+  "ostinato",
+  "pulse",
+  "waltz2"
+ ],
+ "ending": "ring",
+ "architecture": "11 夜组曲：晨雾→露信→窄巷→海雾灯塔→归鸟灯河→雪雨霜→磁极(Bb 三全音)→余烬折光→弧光远桥→流沙玻璃潮→终曲(C 大调)",
+ "remoteKey": "第七夜 Bb 小调（与主调 E 小调为三全音关系）",
+ "progressiveEnding": "尾声 C 大调（关系大调，渐进调性收束）",
+ "sheet": [
+  "suite.musicxml",
+  "suite.pdf",
+  "suite.mscz"
+ ],
+ "integratedLUFS": -14.3,
+ "truePeakDBFS": -1.8,
+ "rmsSpreadDB": 22.4,
+ "resolution": "1920x1080",
+ "fps": 30
+}
