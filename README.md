@@ -65,6 +65,7 @@
 | 12-02 | 折 光 | 升F 小调 · 88 BPM · 34 小节 | [daily-20261202](https://github.com/290354/piano-video/releases/tag/daily-20261202) |
 | 12-03 | 弧 光 | 降B 小调 · 92 BPM · 34 小节 | [daily-20261203](https://github.com/290354/piano-video/releases/tag/daily-20261203) |
 | 12-04 | 远 桥 | F 小调 · 84 BPM · 34 小节 | [daily-20261204](https://github.com/290354/piano-video/releases/tag/daily-20261204) |
+| 12-05 | 变 奏 之 夜 | 降B 小调 · 92 BPM · 33 小节 · 1:06 | [daily-20261205](https://github.com/290354/piano-video/releases/tag/daily-20261205) |
 
 ### 重写的三首（↻，2026-11-21）
 
@@ -172,7 +173,7 @@ README.md
 cover.jpg                 最初单曲的片头封面
 tight.mss                 MuseScore 紧凑谱面样式
 out/                      每件作品的产出（score.json / meta.json / 视频 / 谱面）
-  20261114/ … 20261204/   21 首每日曲
+  20261114/ … 20261205/   22 首每日曲
   suite-20261205/         长篇组曲（含 README.html、sheet/）
 scores/                   每日曲与重写曲的乐谱源文件（*.json）
 pipeline/
